@@ -74,7 +74,7 @@ jobs:
           SOURCE_TYPE: local
           SIGNING_SOURCE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           PLUGIN_WORKSPACE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
-          ARTIFACT_NAME: github-scs-sample-app.tar.gz
+          ARTIFACT_NAME: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           ARTIFACT_VERSION: local-orch-keyless
           PLUGIN_KEYLESS_TYPE: non-harness
       - name: Artifact verify
@@ -88,7 +88,7 @@ jobs:
           SOURCE_TYPE: local
           SIGNING_SOURCE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           PLUGIN_WORKSPACE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
-          ARTIFACT_NAME: github-scs-sample-app.tar.gz
+          ARTIFACT_NAME: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           ARTIFACT_VERSION: local-orch-keyless
           PLUGIN_KEYLESS_TYPE: non-harness
       - name: SLSA attest
@@ -102,7 +102,7 @@ jobs:
           SOURCE_TYPE: local
           SLSA_SOURCE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           PLUGIN_WORKSPACE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
-          ARTIFACT_NAME: github-scs-sample-app.tar.gz
+          ARTIFACT_NAME: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           ARTIFACT_VERSION: local-orch-keyless
           ATTEST_SLSA: "true"
           PLUGIN_KEYLESS_TYPE: non-harness
@@ -117,7 +117,7 @@ jobs:
           SOURCE_TYPE: local
           SLSA_SOURCE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           PLUGIN_WORKSPACE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
-          ARTIFACT_NAME: github-scs-sample-app.tar.gz
+          ARTIFACT_NAME: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           ARTIFACT_VERSION: local-orch-keyless
           VERIFY_SLSA: "true"
           PLUGIN_KEYLESS_TYPE: non-harness
