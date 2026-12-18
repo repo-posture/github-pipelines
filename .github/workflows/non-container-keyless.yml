@@ -54,14 +54,13 @@ jobs:
           HARNESS_ORG_ID: ${{ inputs.harness_org_id }}
           HARNESS_PROJECT_ID: ${{ inputs.harness_project_id }}
           SOURCE_TYPE: local
-          SBOM_SOURCE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           PLUGIN_WORKSPACE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           ARTIFACT_NAME: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           ARTIFACT_VERSION: local-orch-keyless
           SBOM_TOOL: Syft
           SBOM_FORMAT: cyclonedx-json
           PLUGIN_SBOMDESTINATION: /tmp/sbom
-          ATTEST_SBOM: "false"
+          ATTEST_SBOM: "true"
           PLUGIN_KEYLESS_TYPE: non-harness
       - name: Artifact sign
         uses: ./v2/artifact-signing
