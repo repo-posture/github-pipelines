@@ -51,7 +51,6 @@ jobs:
           HARNESS_ORG_ID: ${{ inputs.harness_org_id }}
           HARNESS_PROJECT_ID: ${{ inputs.harness_project_id }}
           SOURCE_TYPE: local
-          SBOM_SOURCE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           PLUGIN_WORKSPACE: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           ARTIFACT_NAME: ${{ github.workspace }}/artifacts/github-scs-sample-app.tar.gz
           ARTIFACT_VERSION: local-orch-keypair
