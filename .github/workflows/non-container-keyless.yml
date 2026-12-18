@@ -61,7 +61,7 @@ jobs:
           SBOM_TOOL: Syft
           SBOM_FORMAT: cyclonedx-json
           PLUGIN_SBOMDESTINATION: /tmp/sbom
-          ATTEST_SBOM: "true"
+          ATTEST_SBOM: "false"
           PLUGIN_KEYLESS_TYPE: non-harness
       - name: Artifact sign
         uses: ./v2/artifact-signing
